@@ -914,4 +914,11 @@ config/database.yml
 *.tar
 *.zip
 
+# ===== PROJECT MANIFESTS =====
+!package.json
+!tsconfig.json
+!.eslintrc.json
+!public/
+!public/**
+
 # ===== END =====

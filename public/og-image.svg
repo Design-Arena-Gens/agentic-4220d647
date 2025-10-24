@@ -1,0 +1,28 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grokGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D7BFF" />
+      <stop offset="45%" stop-color="#A377FF" />
+      <stop offset="100%" stop-color="#FF8ED1" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.25" />
+      <stop offset="70%" stop-color="#0A0C1B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#060711" />
+  <rect x="60" y="60" width="1080" height="510" rx="48" fill="url(#grokGradient)" opacity="0.32" />
+  <ellipse cx="600" cy="315" rx="540" ry="280" fill="url(#glow)" />
+  <text x="120" y="240" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="64" font-weight="600" fill="#F4F6FF">
+    Super Heavy
+  </text>
+  <text x="120" y="320" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="120" font-weight="600" fill="#FFFFFF">
+    GROK
+  </text>
+  <text x="120" y="400" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="64" font-weight="600" fill="#F4F6FF">
+    ADVANTAGE
+  </text>
+  <text x="120" y="470" font-family="'Inter', sans-serif" font-size="28" fill="rgba(244,246,255,0.85)">
+    Orchestrate missions at the speed of thought.
+  </text>
+</svg>
